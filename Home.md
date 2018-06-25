@@ -1,6 +1,6 @@
 Welcome to the SCPSL_Smod_DefaultAmmo wiki!
 
-###Current List of Class Names (as of SCP:SL alpha 6.2)
+### Current List of Class Names (as of SCP:SL alpha 6.2)
 | Class Name |
 |-----------------|
 | SCP_173 |
