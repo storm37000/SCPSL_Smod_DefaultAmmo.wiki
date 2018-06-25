@@ -1,24 +1,24 @@
 Welcome to the SCPSL_Smod_DefaultAmmo wiki!
 
 ###Current List of Class Names (as of SCP:SL alpha 6.2)
-| Class Name      |
+| Class Name |
 |-----------------|
-| SCP_173         |
-| CLASSD          |
-| SPECTATOR       |
-| SCP_106         |
-| NTF_SCIENTIST   |
-| SCP_049         |
-| SCIENTIST       |
-| SCP_079         |
+| SCP_173 |
+| CLASSD |
+| SPECTATOR |
+| SCP_106 |
+| NTF_SCIENTIST |
+| SCP_049 |
+| SCIENTIST |
+| SCP_079 |
 | CHAOS_INSUGENCY |
-| SCP_096         |
-| SCP_049_2       |
-| NTF_LIEUTENANT  |
-| NTF_COMMANDER   |
-| NTF_CADET       |
-| TUTORIAL        |
-| FACILITY_GUARD  |
+| SCP_096 |
+| SCP_049_2 |
+| NTF_LIEUTENANT |
+| NTF_COMMANDER |
+| NTF_CADET |
+| TUTORIAL |
+| FACILITY_GUARD |
 
 ### Config
 Config Option | Value Type | Default Value | Description
