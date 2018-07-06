@@ -1,6 +1,6 @@
 Welcome to the SCPSL_Smod_DefaultAmmo wiki!
 
-### Current List of Class Names (as of SCP:SL alpha 6.2)
+### Current List of Class Names (as of SCP:SL alpha 7.1 and smod 3.1.7-D)
 | Class Name |
 |-----------------|
 | SCP_173 |
@@ -19,6 +19,8 @@ Welcome to the SCPSL_Smod_DefaultAmmo wiki!
 | NTF_CADET |
 | TUTORIAL |
 | FACILITY_GUARD |
+| SCP_939_53 |
+| SCP_939_89 |
 
 ### Config
 Config Option | Value Type | Default Value | Description
