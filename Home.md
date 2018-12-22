@@ -11,7 +11,7 @@ Welcome to the SCPSL_Smod_DefaultAmmo wiki!
 | SCP_049 |
 | SCIENTIST |
 | SCP_079 |
-| CHAOS_INSUGENCY |
+| CHAOS_INSURGENCY |
 | SCP_096 |
 | SCP_049_2 |
 | NTF_LIEUTENANT |
